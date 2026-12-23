@@ -956,5 +956,8 @@ async def twoff(interaction: discord.Interaction):
 
 
 TOKEN = os.getenv("DISCORD_TOKEN")
+if not TOKEN:
+    raise RuntimeError("Configure a variável DISCORD_TOKEN no Railway!")
 bot.run(TOKEN)
+
 
